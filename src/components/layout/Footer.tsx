@@ -3,7 +3,7 @@ const linkClass = "font-medium text-slate-400 hover:text-teal-300 focus-visible:
 
 export const Footer: React.FC = () => {
     return (
-        <footer className="max-w-md pb-16 text-sm text-slate-500 sm:pb-0">
+        <footer className="max-w-md pb-16 text-sm text-slate-400 sm:pb-0">
             <p>
                 Coded in{' '}
                 <a href="https://code.visualstudio.com" className={linkClass} target="_blank" rel="noreferrer">
