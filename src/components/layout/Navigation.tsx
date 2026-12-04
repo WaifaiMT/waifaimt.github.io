@@ -55,7 +55,7 @@ export const DesktopNavigation: React.FC<NavigationProps> = ({ className }) => {
                                 }`}></span>
                             <span className={`nav-text text-xs font-bold uppercase tracking-widest transition-colors ${activeSection === item.id
                                 ? 'text-slate-200'
-                                : 'text-slate-500 group-hover:text-slate-200'
+                                : 'text-slate-400 group-hover:text-slate-200'
                                 }`}>
                                 {item.label}
                             </span>

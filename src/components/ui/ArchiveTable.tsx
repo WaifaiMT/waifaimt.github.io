@@ -27,7 +27,7 @@ export const ArchiveTable: React.FC<ArchiveTableProps> = ({ projects }) => {
                             className="border-b border-slate-300/10 last:border-none"
                         >
                             <td className="py-4 pr-4 align-top text-sm">
-                                <div className="translate-y-px font-mono text-slate-500">
+                                <div className="translate-y-px font-mono text-slate-400">
                                     {project.year}
                                 </div>
                             </td>
@@ -51,7 +51,7 @@ export const ArchiveTable: React.FC<ArchiveTableProps> = ({ projects }) => {
                                         {project.title}
                                     </div>
                                 </div>
-                                <div className="text-slate-500 sm:hidden">
+                                <div className="text-slate-400 sm:hidden">
                                     {project.madeAt}
                                 </div>
                                 <ul className="flex -ml-2 mt-2 flex-wrap sm:hidden" aria-label="Technologies used">

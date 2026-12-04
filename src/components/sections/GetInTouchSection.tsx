@@ -49,7 +49,7 @@ export const GetInTouchSection: React.FC<SectionProps> = ({ id, className }) => 
                                         <div className="bg-gradient-to-r from-teal-500/10 to-blue-500/10 rounded-lg p-4 border border-teal-500/20 h-48">
                                             <div className="flex items-center gap-3 mb-3">
                                                 <MessageCircle className="w-6 h-6 text-teal-400" />
-                                                <h5 className="font-semibold text-slate-200">Send me a message</h5>
+                                                <h4 className="font-semibold text-slate-200">Send me a message</h4>
                                             </div>
                                             <p className="text-slate-400 mb-4 text-sm">
                                                 Tell me about your project, ask questions, or just say hello. I&apos;ll get back to you within 24 hours.
@@ -70,7 +70,7 @@ export const GetInTouchSection: React.FC<SectionProps> = ({ id, className }) => 
                                         <div className="bg-gradient-to-r from-teal-500/10 to-blue-500/10 rounded-lg p-4 border border-teal-500/20 h-48">
                                             <div className="flex items-center gap-3 mb-3">
                                                 <Mail className="w-6 h-6 text-teal-400" />
-                                                <h5 className="font-semibold text-slate-200">Email me directly</h5>
+                                                <h4 className="font-semibold text-slate-200">Email me directly</h4>
                                             </div>
                                             <p className="text-slate-400 mb-4 text-sm">
                                                 Prefer to use your own email client? Send me a message directly.
@@ -94,13 +94,13 @@ export const GetInTouchSection: React.FC<SectionProps> = ({ id, className }) => 
                                         <div className="bg-slate-800/50 rounded-lg p-4 border border-slate-700 h-46">
                                             <div className="flex items-center gap-3 mb-3">
                                                 <div className="w-3 h-3 bg-green-400 rounded-full animate-pulse"></div>
-                                                <h5 className="font-medium text-slate-200">Available for work</h5>
+                                                <h4 className="font-medium text-slate-200">Available for work</h4>
                                             </div>
                                             <p className="text-sm text-slate-400 mb-4">
                                                 I&apos;m currently available for freelance projects and full-time opportunities.
                                                 Let&apos;s discuss how we can work together!
                                             </p>
-                                            <div className="text-xs text-slate-500">
+                                            <div className="text-xs text-slate-400">
                                                 Response time: Usually within 24 hours
                                             </div>
                                         </div>

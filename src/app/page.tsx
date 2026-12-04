@@ -21,20 +21,20 @@ export default function HomePage() {
       <Navigation />
 
       {/* Mobile Hero Section - Show only on mobile */}
-      <div className="lg:hidden">
+      <header className="lg:hidden">
         <div className="mx-auto max-w-screen-xl px-6 pt-20 py-12 font-sans md:px-12 md:py-20">
           <HeroSection />
         </div>
-      </div>
+      </header>
 
       {/* Desktop-only fixed sidebar */}
-      <div className="hidden lg:flex fixed top-0 left-0 h-screen w-[50%] max-w-2xl flex-col justify-between py-24 pl-24 pr-12 z-20">
+      <header className="hidden lg:flex fixed top-0 left-0 h-screen w-[50%] max-w-2xl flex-col justify-between py-24 pl-24 pr-12 z-20">
         <div>
           <Header />
           <DesktopNavigation />
         </div>
         <SocialLinks />
-      </div>
+      </header>
 
       {/* Content is rendered once (section ids must be unique for scroll links);
           on desktop it moves into the right half beside the sidebar */}
